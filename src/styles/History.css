@@ -1,0 +1,19 @@
+.history-container {
+  padding: 2rem;
+  background-color: #F9FAFB;
+  min-height: 100vh;
+}
+
+.filter-select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #D7C7F4;
+  margin-bottom: 20px;
+}
+
+.history-card {
+  background: linear-gradient(180deg, #F3EBF9 0%, #E7DBF5 100%);
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}

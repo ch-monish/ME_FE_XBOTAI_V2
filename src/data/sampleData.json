@@ -1,0 +1,10 @@
+[
+  {
+    "question": "Can you explain RESTful APIs?",
+    "response": "RESTful APIs are designed around the REST (Representational State Transfer) architecture, which uses HTTP requests to access and manipulate data. They follow a stateless, client-server, cacheable communications protocol."
+  },
+  {
+    "question": "Hi, what is the weather?",
+    "response": "The weather today is cloudy with a chance of sunshine."
+  }
+]
